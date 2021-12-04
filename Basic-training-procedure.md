@@ -87,3 +87,7 @@ Usually it takes about 400 epochs for the nets to mature, however they can be ve
 To compare different architectures/trainer settings one look at the validation loss between runs. But keep in mind that the validation loss depends on the dataset used and the way loss function is calculated. Even things like increasing fen skipping or disabling smart fen skipping affter the validation loss. In these cases it is necessary to play the games with the networks being produced.
 
 There is some variance in the training. Usually when one trains multiple runs in the same way but with different random seeds (seeds are random if not specified) the resulting networks vary in strength measurably. It requires more than 1 run with the same settings to get a meaningful comparision when exploring code changes. There's a good chance that at least one run from a set of 4 is of relatively good quality. Rarely networks might even get corrupted during training and result in significantly worse playing strength while not showing any other symptoms (loss, visualization).
+
+# Overseeing the training process through tensorboard
+
+TODO: this
