@@ -1,0 +1,1 @@
+It is important to understand what tools are available and how they work. In this section individual components of the trainer and and other utilities will be described.
