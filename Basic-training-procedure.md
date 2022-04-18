@@ -60,7 +60,7 @@ The `--no-wld-fen-skipping` parameter disables stochastic filtering of samples b
 
 ### Restarting from a .nnue/.pt
 
-To restart from a .nnue first it needs to be converted to .pt. This can be done by invoking `python serialize.py `--features=<feature set of the .nnue file> nn.nnue nn.pt`.
+To restart from a .nnue first it needs to be converted to .pt. This can be done by invoking `python serialize.py --features=<feature set of the .nnue file> nn.nnue nn.pt`.
 
 The `--resume-from-model` parameter specifies a path to the .pt model to load as the initial training model. Since it doesn't save the training state nor optimizer state the training is restarted from scratch, with just the weights and biases loaded from the .pt model instead of being reinitialized.
 
