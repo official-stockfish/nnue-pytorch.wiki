@@ -1,0 +1,1 @@
+NNUEv4 training guide: https://github.com/official-stockfish/Stockfish/pull/3927
