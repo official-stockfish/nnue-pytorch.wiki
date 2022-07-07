@@ -71,6 +71,8 @@ Right now Chess960 is not supported, and the source data must not contain Chess9
 * [nodes5000pv2_UHO.binpack](https://drive.google.com/file/d/1UQdZN_LWQ265spwTBwDKo0t1WjSJKvWY/view?usp=sharing) - a recent attempt to use fixed nodes instead of fixed depth for data generation using Stockfish. It produces the best playing nets for [the UHO books.](https://www.sp-cc.de/uho_xxl_project.htm) and at least on par with the depth 9 dataset for others.
 * [training_data.binpack](https://drive.google.com/file/d/1RFkQES3DpsiJqsOtUshENtzPfFgUmEff/view) - the first good dataset derived from Lc0. It was used to beat the then master Stockfish net.
 * [T60T70wIsRightFarseer.binpack](https://drive.google.com/file/d/1_sQoWBl31WAxNXma2v45004CIVltytP8/view) - a mix of various datasets, including Lc0 T60, T70 data, Stockfish self-play data from openings it usually gets wrong, and some more converted Lc0 data from Farseer. It is currently one of the best datasets available.
+* [dfrc_n5000.binpack](https://drive.google.com/file/d/17vDaff9LAsVo_1OfsgWAIYqJtqR8aHlm/view) - new data generated with stockfish at 5000 nodes per move, from [DFRC](https://www.schemingmind.com/home/knowledgebase.aspx?article_id=123) [opening book](https://github.com/official-stockfish/books/blob/master/DFRC_openings.epd.zip). Not used in isolation.
+* Leela-dfrc_n5000.binpack - made by running `python3` [interleave_binpacks.py](https://github.com/official-stockfish/Stockfish/blob/tools/script/interleave_binpacks.py) `T60T70wIsRightFarseer.binpack dfrc_n5000.binpack Leela-dfrc_n5000.binpack`. Used for retraining the network.
 
 # Using datasets in practice
 
