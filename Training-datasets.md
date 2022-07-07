@@ -36,6 +36,12 @@ The noob_3moves.epd opening book can be found [in the Stockfish book repo](https
 
 The [Lc0 data rescorer](https://github.com/Tilps/lc0/tree/rescore_tb) has a functionality to convert the data to .plain format that's used for NNUE datasets. Datasets produced in this way are of higher quality than the ones generated with Stockfish, and generally end up producing better networks.
 
+### Installing the Lc0 data converter
+
+TODO: this
+
+### Running the Lc0 data converter
+
 Borg, who created the functionality, originally used this script to create the first batch of data derived from Lc0
 ```
 #!/usr/bin/env bash
