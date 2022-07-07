@@ -1,4 +1,4 @@
-# Training examples based on historical Stockfish networks
+## Training examples based on historical Stockfish networks
 
 2022-07-04: https://github.com/official-stockfish/Stockfish/pull/4100
 
