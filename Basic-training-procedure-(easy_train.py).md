@@ -14,6 +14,8 @@ Even though the `easy_train.py` script is placed in the `scripts` directory of t
 
 ## Dependencies and requirements
 
+On Windows MSYS2 is required. It must be installed by the user, and its bin directory must be in the PATH environmental variable.
+
 TODO: what globally available software is required. Clarify msys2 requirement/setup
 
 ## Workspace and experiment setup
