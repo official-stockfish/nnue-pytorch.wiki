@@ -102,15 +102,15 @@ TODO: needs verification
 
 ```
 python easy_train.py \
-    --training-dataset=dfrc_n5000.binpack \ # see wiki on datasets
-    --validation-dataset=dfrc_n5000.binpack \ # see wiki on datasets
+    --training-dataset=Leela-dfrc_n5000.binpack \ # see wiki on datasets
+    --validation-dataset=Leela-dfrc_n5000.binpack \ # see wiki on datasets
     --num-workers=4 \ # enough to get good speed on pretty much all gpus
     --threads=2 \ # enough to get good speed on pretty much all gpus
     --gpus="0," \ # use only the first gpu, no multi-gpu training as of right now
     --runs-per-gpu=1 \ # you can increase it if your gpu is not saturated
     --start-from-experiment=test \ # the name of the experiment to retrain from, will choose the best/latest network. Alternatively use --start-from-model
     --batch-size=16384 \
-    --max_epoch=600 \ # nets start getting saturated at around epoch 400
+    --max_epoch=800 \ # nets start getting saturated at around epoch 400, but give it some more time now since we're using lower LR and a slower schedule
     --do-network-training=True \
     --do-network-testing=True \
     --tui=True \
@@ -118,8 +118,8 @@ python easy_train.py \
     --random-fen-skipping=3 \
     --start-lambda=1.0 \
     --end-lambda=0.75 \
-    --gamma=0.992 \ # you might want to use a slightly higher gamma for retraining, up to 0.994
-    --lr="8.75e-4" \ # you might want to use a slightly lower learning rate for retraining, up to 2 times lower
+    --gamma=0.995 \ # reduce LR slower than in the first training session
+    --lr="4.375e-4" \ # half the start LR
     --fail-on-experiment-exists=True \
     --build-engine-arch=x86-64-modern \ # you might change this to an other architecture if you CPU supports it (this is the ARCH parameter of the stockfish makefile)
     --build-threads=2 \
