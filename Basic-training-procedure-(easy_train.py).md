@@ -65,7 +65,7 @@ python easy_train.py \
     --validation-dataset=nodes5000pv2_UHO.binpack \ # see wiki on datasets
     --num-workers=4 \ # enough to get good speed on pretty much all gpus
     --threads=2 \ # enough to get good speed on pretty much all gpus
-    --gpus="0," \ # use only the first gpu, no multi-gpu training as of right now
+    --gpus="0," \ # use only the first gpu, no multi-gpu training as of right now; if multiple gpus are specified here then just more runs will be done in parallel
     --runs-per-gpu=1 \ # you can increase it if your gpu is not saturated
     --batch-size=16384 \
     --max_epoch=600 \ # nets start getting saturated at around epoch 400
@@ -106,7 +106,7 @@ python easy_train.py \
     --validation-dataset=Leela-dfrc_n5000.binpack \ # see wiki on datasets
     --num-workers=4 \ # enough to get good speed on pretty much all gpus
     --threads=2 \ # enough to get good speed on pretty much all gpus
-    --gpus="0," \ # use only the first gpu, no multi-gpu training as of right now
+    --gpus="0," \ # use only the first gpu, no multi-gpu training as of right now; if multiple gpus are specified here then just more runs will be done in parallel
     --runs-per-gpu=1 \ # you can increase it if your gpu is not saturated
     --start-from-experiment=test \ # the name of the experiment to retrain from, will choose the best/latest network. Alternatively use --start-from-model
     --batch-size=16384 \
