@@ -18,9 +18,15 @@ On Windows MSYS2 is required. It must be installed by the user, and its bin dire
 
 TODO: what globally available software is required. Clarify msys2 requirement/setup
 
-## Workspace and experiment setup
+## Setup instructions
 
-TODO: what the script sets up on the workspace level, and on the experiment level. Also specify how it does it and when it does (not) do it.
+### Windows
+
+TODO: detailed step by step how to set this up from a clean system install
+
+### Linux
+
+TODO: detailed step by step how to set this up from a clean system install
 
 ## Workspace directory structure
 
