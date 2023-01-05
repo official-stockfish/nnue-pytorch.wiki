@@ -80,6 +80,8 @@ Right now Chess960 is not supported, and the source data must not contain Chess9
 * [dfrc_n5000.binpack](https://drive.google.com/file/d/17vDaff9LAsVo_1OfsgWAIYqJtqR8aHlm/view) - new data generated with stockfish at 5000 nodes per move, from [DFRC](https://www.schemingmind.com/home/knowledgebase.aspx?article_id=123) [opening book](https://github.com/official-stockfish/books/blob/master/DFRC_openings.epd.zip). Not used in isolation.
 * Leela-dfrc_n5000.binpack - made by running `python3` [interleave_binpacks.py](https://github.com/official-stockfish/Stockfish/blob/tools/script/interleave_binpacks.py) `T60T70wIsRightFarseer.binpack dfrc_n5000.binpack Leela-dfrc_n5000.binpack`. Used for retraining the network.
 
+TODO: https://robotmoon.com/nnue-training-data/, inquire linrock about exact datasets used and the process, replicate from zero if needed
+
 # Using datasets in practice
 
 Usually it is not enough to train a network on one dataset only. Moreover, the order of the datasets trained with matters. It is usually best to first train a network with datasets generated with Stockfish (depth 9, nodes 5000), and then retrain an already good network using various Lc0-derived datasets. Training solely on the Lc0-derived datasets doesn't produce as good results, presumably either to position coverage or the concepts are too hard to learn from scratch. How to retrain a network with a different dataset can be found in the "Basic Training Procedure" section of this wiki.
