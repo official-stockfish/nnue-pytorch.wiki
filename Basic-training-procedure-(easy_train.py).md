@@ -1,4 +1,4 @@
-This section explains what the `easy_train.py` script actually does, its quirks, and how to use if effectively.
+This section explains what the `easy_train.py` script actually does, its quirks, and how to use if effectively. The script can be found in the script directory of this repo, and is the only necessary file to proceed.
 
 # What is `easy_train.py`
 
