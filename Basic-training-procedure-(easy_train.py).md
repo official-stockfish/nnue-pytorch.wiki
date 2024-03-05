@@ -14,7 +14,7 @@ Even though the `easy_train.py` script is placed in the `scripts` directory of t
 
 ## Dependencies and requirements
 
-On Windows MSYS2 is required. It must be installed by the user, and its bin directory must be in the PATH environmental variable.
+On Windows MSYS2 with GCC installed is required. It can be installed easily following https://packages.msys2.org/groups/mingw-w64-x86_64-toolchain. The compiler must be callable from the command line by just `gcc`, i.e. the folder with its binaries must be added to the PATH environmental variable.
 
 TODO: what globally available software is required. Clarify msys2 requirement/setup
 
