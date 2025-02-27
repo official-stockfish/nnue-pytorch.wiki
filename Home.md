@@ -1,6 +1,7 @@
 Welcome to the nnue-pytorch wiki!
 
 It's currently WIP, but in the future you will find here the following things:
+
 * common problems when trying to run the trainer
 * various way of how to train networks
 * detailed information about the various knobs that can be adjusted
