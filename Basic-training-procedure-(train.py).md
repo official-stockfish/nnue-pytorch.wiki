@@ -1,4 +1,4 @@
-This section assumes that the libraries are installed and the trainer can be ran. Test by running `python train.py --help`. It also assumes that the user already has the training data they want to use for training.
+This section assumes that the libraries are installed and the trainer can be run. Test by running `python train.py --help`. It also assumes that the user already has the training data they want to use for training.
 
 # Running the trainer
 
