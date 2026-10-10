@@ -38,6 +38,20 @@ The noob_3moves.epd opening book can be found [in the Stockfish book repo](https
 
 The [Lc0 data rescorer](https://github.com/Tilps/lc0/tree/rescore_tb) has a functionality to convert the data to .plain format that's used for NNUE datasets. Datasets produced in this way are of higher quality than the ones generated with Stockfish, and generally end up producing better networks.
 
+### Latest rescoring run
+
+* Used [`xu-shawn/lc0`](https://github.com/xu-shawn/lc0) at revision [`3f83fab871d641e8aaed8a55481f3b7487977606`](https://github.com/xu-shawn/lc0/commit/3f83fab871d641e8aaed8a55481f3b7487977606), the `relabel_dual_stream_higher_batches` branch, with `network_base=BT4-tf13tune`.
+* Run the rescoring command for each input chunk (set `output_path`, `base_name_tmp`, and `idx` for the chunk):
+  ```bash
+  /workspace/nnue-pytorch/relabel/lc0/build/release/lc0 \
+    /workspace/nnue-pytorch/relabel/${network_base}.pb.gz \
+    ${output_path}/${base_name_tmp}_${idx}.binpack \
+    ${output_path}/${base_name_tmp}_${idx}.relabel-${network_base}.binpack \
+    1024
+  ```
+* Rescored datasets: [linrock_relabel_1](https://huggingface.co/datasets/vondele/linrock_relabel_1/tree/main) and [linrock_relabel_2](https://huggingface.co/datasets/vondele/linrock_relabel_2/tree/main).
+
+
 ### Installing the Lc0 data converter
 
 TODO: this
