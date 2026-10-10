@@ -1,3 +1,9 @@
+# Training infrastructure
+
+See [the training workflow guide](https://github.com/vondele/nettest#execution-of-a-recipe) for reproducible training, conversion, optimization, and engine testing and [[Developing and testing with Docker|Developing-and-testing-with-Docker]] for local development checks.
+
+The component descriptions below are historical and may refer to older layouts or implementations. Use the current source and CLI help for exact behavior.
+
 It is important to understand what tools are available and how they work. In this section individual components of the trainer and and other utilities will be described.
 
 # List of components

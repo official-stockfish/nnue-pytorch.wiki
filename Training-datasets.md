@@ -1,3 +1,5 @@
+For recipe-based dataset selection and automatic downloads, see [[Training workflows|Basic-training-procedure-(training-workflows)]]. The datasets and generation examples below document historical training experiments.
+
 # What makes a good dataset
 
 We don't really know. Datasets with more "positional" evaluations might be better, as we find datasets derived from Lc0 training data to be good. Better evaluations don't always give better results, as it's a tradeoff between quality and learnability. Good datasets are chosen empirically.

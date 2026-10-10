@@ -1,43 +1,21 @@
-# Requirements
+# Hardware requirements
 
-Minimal hardware requirements for running a single instance of the nnue-pytorch trainer:
+GPU training requires at least:
 
-- NVIDIA GPU (CUDA requirement)
-- 4GB VRAM
-- 2GB RAM
+- 16 GB of system RAM.
+- 8 GB of GPU VRAM. This is tight; more VRAM gives room for larger batches and networks.
+- A supported NVIDIA or AMD/ROCm GPU and its driver.
 
-Reasonable hardware for running a single instance of the nnue-pytorch trainer:
+`run_docker.sh` supports NVIDIA, AMD/ROCm, and CPU development containers. CPU is useful for correctness checks; native Apple Silicon MPS setup is described in the repository README. See [[Developing and testing with Docker|Developing-and-testing-with-Docker]].
 
-- Nvidia GTX 1080ti
-- 6GB VRAM
-- 4GB RAM
-- 8 CPU threads
-- 20GB of disk space
+## Storage and datasets
 
-Recommended hardware for running a single instance of the nnue-pytorch trainer:
+The complete set of binpacks listed in [the threats training recipe](https://github.com/vondele/nettest/blob/master/threats.yaml) requires 800+ GB of storage. Allow additional space for checkpoints, caches, and other outputs. Fast storage helps data loading and caching.
 
-- Nvidia RTX 2080
-- 8GB VRAM
-- 8GB RAM
-- 12 CPU threads
-- 50GB of disk space
+Training can also use a single small binpack, which requires much less disk space but produces weaker networks. Adjust the recipe's dataset selection to suit your storage and training goals. The full recipe's dataset size is not a minimum requirement for every training run. See [[Training workflows|Basic-training-procedure-(training-workflows)]].
 
-Reasonable hardware for running network testing in real time alongside training:
+## Training and engine testing
 
-- 400MB RAM / game concurrency
-- 16 CPU threads
+Memory use depends on architecture, batch size, and loader settings. Choose settings that fit your GPU, especially with 8 GB VRAM. Running multiple training jobs requires additional memory.
 
-Recommended hardware for running network testing in real time alongside training:
-
-- 500MB RAM / game concurrency
-- 32 CPU threads
-
-# Additional notes
-
-It is possible to run multiple trainer instance in parallel. This is often done to fully saturate high-end GPUs and reduce impact of variance between runs. High-end GPUs usually require 2 runs in parallel on each GPU to saturate it.
-
-Testing the networks as they are produced is a heavy task, and usually will impact training speed even when not utilizing virtual cores due to memory bandwidth.
-
-# Benchmarks
-
-TODO: A trainer benchmark script.
+Engine testing requires additional system RAM and CPU resources. Running matches alongside training can reduce training throughput because both compete for CPU and memory bandwidth. Size concurrency for the resources available after accounting for training.
