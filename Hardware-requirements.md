@@ -2,8 +2,8 @@
 
 GPU training requires at least:
 
-- 16 GB of system RAM.
-- 8 GB of GPU VRAM. This is very tight however.
+- 10 GB of system RAM.
+- 13 GB of GPU VRAM. This is very tight however.
 - A supported NVIDIA or AMD/ROCm GPU and its driver.
 
 `run_docker.sh` supports NVIDIA, AMD/ROCm, and CPU development containers. CPU is useful for correctness checks; native Apple Silicon MPS setup is described in the repository README. See [[Developing and testing with Docker|Developing-and-testing-with-Docker]].
